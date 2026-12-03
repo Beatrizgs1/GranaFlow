@@ -1,0 +1,8 @@
+-keepattributes *Annotation*, InnerClasses
+-dontnote kotlinx.serialization.**
+-keepclassmembers class kotlinx.serialization.json.** { *** Companion; }
+-keepclasseswithmembers class br.edu.unasp.granaflow.** { kotlinx.serialization.KSerializer serializer(...); }
+-keep,includedescriptorclasses class br.edu.unasp.granaflow.**$$serializer { *; }
+-dontwarn org.slf4j.**
+-dontwarn java.lang.management.ManagementFactory
+-dontwarn java.lang.management.RuntimeMXBean
