@@ -1,5 +1,14 @@
 # GranaFlow
 
+Integrantes
+
+Ana Luisa
+Beatriz Gonçalves
+Julia Souza
+Thiago Lima
+Renan Santos
+Rafael Maximo
+
 Seu dinheiro em movimento, com clareza.
 
 O GranaFlow é um aplicativo Android nativo de gestão financeira pessoal. Ele mostra o caminho do dinheiro como uma história: saldo e categorias conectados, uma linha do tempo das movimentações e metas tratadas como missões. O visual segue o protótipo feito no Figma Make.
